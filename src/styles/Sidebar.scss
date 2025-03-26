@@ -1,0 +1,36 @@
+@import 'variable';
+
+.sidebar {
+    width: 4%;
+    border: none !important;
+
+    @include media-query(md) {
+      display: none;
+    }
+.logoh{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // margin: auto;
+  // background: red;
+  height: 60px;
+  .logo{
+    width: 40px;
+  }
+
+}
+    
+  
+    .MuiDrawer-paper {
+      width: 4%; // Adjusts the width of the drawer content
+      overflow-x: hidden;
+      border: none !important; // Removes border from MUI drawer
+    // box-shadow: none !important; // Removes any shadow that might resemble a border
+    }
+  
+    .MuiListItemText-root {
+      font-size: 12px; // Adjust text size if needed
+      text-align: center;
+    }
+  }
+  

@@ -1,0 +1,25 @@
+$primary-bg: #f9f7ff;
+$highligth-bg: #821adc;
+$gray-text: #88898f;
+$pale-pink: #f7f2fe;
+$pale-pink-bg: #f7f1ff;
+$green-hg: #2cc84a;
+$green-txt: #6bd881;
+$font-family: "DM Sans", sans-serif;
+$main-txt:#3c3c3c;
+$hg-txt:#555555;
+
+
+$breakpoints: (
+  xs: 480px,
+  sm: 768px,
+  md: 1024px,
+  lg: 1200px,
+  xl: 1440px
+);
+
+@mixin media-query($size) {
+  @media (max-width: map-get($breakpoints, $size)) {
+    @content;
+  }
+}
