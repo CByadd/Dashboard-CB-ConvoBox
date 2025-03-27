@@ -43,6 +43,11 @@ gap: 1rem;
         font-size: 1.3rem;
         margin-left: 1rem;
         color: $hg-txt;
+
+
+        strong{
+            color: black;
+        }
                 
   @include media-query(1020px) {
     margin-left: 5px;
