@@ -8,6 +8,12 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+ 
+}
+
+body {
+ 
+  overflow-x: hidden;
 }
 
 
@@ -16,12 +22,14 @@
   background: $primary-bg;
   font-family: "DM Sans", sans-serif;
   width: 100dvw;
+  overflow-x: hidden;
 
   @include media-query(lg) {
     // // width: 100dvw;
     // width: max-content;
     // flex-direction: column;
     width: 100dvw;
+    overflow-x: hidden;
   }
 
   .main-content {
@@ -29,6 +37,7 @@
     display: flex;
     flex-direction: column;
     // padding: 10px;
-    align-items: center; // Center children horizontally
+    align-items: center;
+    overflow-x: hidden; // Center children horizontally
   }
 }
