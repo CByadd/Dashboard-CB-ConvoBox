@@ -5,7 +5,7 @@ import './../styles/Navbar.scss';
 
 const Navbar = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const isSmallScreen = useMediaQuery("(max-width: 1020px)"); // Detect small screen
+  const isSmallScreen = useMediaQuery("(max-width: 1020px)"); 
 
   const toggleDrawer = (open) => (event) => {
     if (event.type === "keydown" && (event.key === "Tab" || event.key === "Shift")) {
@@ -17,11 +17,11 @@ const Navbar = () => {
   return (
     <AppBar position="static" className="navbar">
       <Toolbar>
-        {/* Change text based on screen size */}
         
-       <h1> {isSmallScreen ? <div className="logotxt"><img className="logox"  src="/img/convobox.png" alt="" /><p>ConvoBox</p></div> : <div>Dashboard</div>}</h1>
+        
+       <h1> {isSmallScreen ? <div className="logotxt"><img className="logox"  src="/img/convobox.png" alt="" /><p>Convo<strong>Box</strong></p></div> : <div>Dashboard</div>}</h1>
      
-        {/* Hamburger Menu for Small Screens */}
+        
         <IconButton 
           edge="end" 
           className="menu-icon" 
@@ -32,7 +32,7 @@ const Navbar = () => {
           <MenuIcon />
         </IconButton>
 
-        {/* Right-Side Drawer Menu */}
+    
         <Drawer anchor="right" open={drawerOpen} onClose={toggleDrawer(false)}>
           <div className="drawer-content" onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}>
             <List>
@@ -49,7 +49,7 @@ const Navbar = () => {
           </div>
         </Drawer>
 
-        {/* Normal Navbar Content for Larger Screens */}
+        
         <span className="nav-content">
           <h5>Current Plan: <strong>Basic</strong></h5>
           <h5>Wallet Balance: <strong>₹1,841</strong></h5>

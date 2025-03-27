@@ -26,8 +26,8 @@ position: relative;
 
 
 .grid-container {
-  // Exactly 3 equal columns
-  gap: 1rem; // Controls spacing between boxes
+
+  gap: 1rem; 
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   margin: auto;
@@ -435,7 +435,7 @@ padding: 1rem;
   border-radius: 10px;
   box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
   height: 190px;
-  width: 315px; // Ensures each box takes the full width of the grid cell
+  width: 315px; 
 
   @include media-query(1000px) {
  width: 400px;

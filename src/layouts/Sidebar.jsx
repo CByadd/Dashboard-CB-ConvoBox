@@ -46,7 +46,7 @@ const Sidebar = () => {
           <ListItemText primary="Settings" />
         </ListItem>
 
-        {/* Example with an Image */}
+       
         <ListItem button>
           <ListItemIcon>
             <img src="/img/settings.png" alt="Custom Icon" style={{ width: 24, height: 24 }} />

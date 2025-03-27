@@ -52,7 +52,7 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard">
-      {/* Grid Layout */}
+      
       <Grid container spacing={2} className="grid-container">
       <Grid container spacing={2} className="grid-container">
   <Grid item xs={12} sm={6} md={4}>
@@ -136,16 +136,16 @@ export default function Dashboard() {
             outerRadius: 50,
             paddingAngle: 2,
             cornerRadius: 1,
-            cx: "150%", // Centers horizontally
-            cy: "50%", // Centers vertically
+            cx: "150%", 
+            cy: "50%", 
           },
         ]}
         slotProps={{ legend: { hidden: true } }}
         sx={{
-          "& .MuiChartsLegend-root": { display: "none" }, // ✅ Hides legend space
+          "& .MuiChartsLegend-root": { display: "none" }, 
         }}
-        width={150} // Increase width to prevent cropping
-        height={150} // Increase height to prevent cropping
+        width={150} 
+        height={150} 
       />
     </div>
     <div className="piechartinfo">
@@ -236,36 +236,36 @@ className="barchart"
         { 
           scaleType: "band", 
           data: xdata.map((item) => item.label), 
-          // label: "Months"
+      
         }
       ]}
       yAxis={[]}
       series={[
         { 
           data: xdata.map((item) => item.value),
-          // label: "Revenue",
+        
           color: "#821adc",
           gapRatio: 2,
-          // Custom Bar Color
+         
         }
       ]}
 
       slotProps={{
         bar: {
           style: {
-            rx: 10, // Rounded corners (radius)
+            rx: 10, 
             width: 15,
             display:"flex",
             justifyContent:"center",
-            alignItems:"center" // Adjust thickness (not directly supported, so use barPadding)
+            alignItems:"center" 
           },
         },
       }}
        
       barPadding={0.}
-      // grid={{ vertical: true, horizontal: true }} // Adds Grid Lines
+     
       tooltip={{ trigger: "axis" }} 
-      sx={{ mx: "auto", display: "flex", justifyContent: "center" }} // Enables Tooltip
+      sx={{ mx: "auto", display: "flex", justifyContent: "center" }}
       
       height={400}
     />

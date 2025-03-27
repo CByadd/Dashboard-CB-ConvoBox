@@ -2,7 +2,7 @@
 
 
 
-// Example usage:
+
 
 .navbar{
     position: absolute;
@@ -43,6 +43,10 @@ gap: 1rem;
         font-size: 1.3rem;
         margin-left: 1rem;
         color: $hg-txt;
+                
+  @include media-query(1020px) {
+    margin-left: 5px;
+  }
     }
 
     span{
